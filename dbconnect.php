@@ -3,7 +3,7 @@
 $host = 'localhost';
 $db   = 'mat';
 $user = 'mat';
-$pass = 'CHANGE_ME';
+$pass = 'uncle@panel';
 $charset = 'utf8mb4';
 
 $dsn = "mysql:host=$host;dbname=$db;charset=$charset";
